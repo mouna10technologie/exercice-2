@@ -1,0 +1,57 @@
+.premier{  display: flex;
+    padding: 100px;
+   
+    margin: 100px;
+
+}
+
+.a{  }
+
+.deuxieme{ display: flex;
+
+
+padding: 100px;
+margin: 100Px;
+
+}
+
+
+
+
+
+.text_visible{
+border: solid; color: black;
+ width: 200px; ;
+ height: 200px;
+ background-color: aqua;
+}
+
+
+.text_invisible{
+border: solid; color: black;
+overflow: hidden;
+width:200px ;
+height:200px ;
+background-color: aquamarine;
+
+}
+
+.text_barre{
+border: solid; color: black;
+overflow: scroll;
+width:200px ;
+height: 200px;
+background-color: blueviolet;
+
+}
+
+.text_auto{
+
+border: solid; color: black;
+overflow: auto;
+
+
+width:200px ;
+height:200px ;
+background-color: bisque;
+}

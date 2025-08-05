@@ -1,0 +1,57 @@
+.Box1{
+    background-color: red;
+width: 60px;
+height:60px;
+margin: 2px;
+}
+
+.Box2{
+
+    background-color:greenyellow;
+    width: 60px;
+height:60px;
+
+margin: 2%;
+}
+
+.Box3{
+   background-color: deepskyblue;
+  width: 60px;
+height:60px;
+margin: 2px;
+
+}
+
+
+.Box4{
+background-color: orange;
+width: 60px;
+height:60px;
+
+margin: 2px;
+
+}
+
+/*.Box1,.Box2,.Box3,.Box4{
+
+width: 60px;
+height:60px;
+padding: 80%;
+margin: 80%;
+gap: 6px;
+
+}*/
+
+.Box{
+display: flex;
+
+}
+
+
+.logo {
+   display: flex;
+}
+ 
+p{
+    margin: 4PX;
+}

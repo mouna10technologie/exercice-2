@@ -1,0 +1,25 @@
+.union{
+    display: flex;
+    justify-content: space-around;
+    background-color: midnightblue;
+    color: aliceblue;
+}
+
+.image_paragraphe img {
+
+    width: 9em;
+    height: 9em;
+     border-radius: 40px;
+    margin: 4Opx;
+}
+
+#search{
+    margin: 10px;
+    padding: 20px;
+}
+
+.case {
+     margin: 20px;
+     gap: 20px;
+     padding: 20px;
+}

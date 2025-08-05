@@ -1,0 +1,28 @@
+.carte{
+display: flex;
+}
+
+.image{
+   width: 50em;
+    height:  20em;
+   object-fit:contain;
+    object-position: left;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+        border-radius: 40%;
+}
+.globale{
+ border: solid black ;
+
+
+}
+.paragraphe{
+    margin-left: 20px;
+}
+
+.paragraphe p {
+    margin-LEFT: 50px;
+}

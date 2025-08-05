@@ -1,0 +1,71 @@
+body {
+    background-color:aquamarine;
+    background-image: url(https://mir-s3-cdn-cf.behance.net/project_modules/1400/33183045985241.58444852212a5.jpg);
+
+   background-position: center;
+   background-repeat: no-repeat;
+    background-size:  cover;
+}
+
+.tete {
+
+    display: flex;
+    margin: 2px;
+    justify-content: space-around;
+    align-items: center;
+    background-color: hotpink;
+}
+
+.contenu_main {
+
+    display: flex;
+    justify-content: space-between
+}
+
+.smiyat{
+    display: flex;
+    justify-content: space-between;
+}
+
+.date_lieu {
+    display: flex;
+    justify-content: right;
+    align-items: flex-start;
+    padding: 4px;
+}
+
+
+.foot {
+    display: flex;
+    justify-content: right;
+    padding: 3PX;
+}
+
+.naissance_francais,
+.naissance_arabe,
+.date {
+
+
+    padding: 4Px;
+}
+
+.naissance_arabe{
+    text-align: right;
+}
+
+.a,
+.b,
+.c {
+    display: flex;
+    justify-content: space-between;
+    padding: 3px;
+}
+
+.imagea{
+    text-align: center;
+}
+
+.kolchi{
+    display: flex;
+    flex-direction: column;
+}

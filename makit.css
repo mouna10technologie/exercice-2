@@ -1,0 +1,43 @@
+.image-makit{
+width: 80px;
+height:80px;
+position:absolute;
+border-radius: 100px;
+}
+
+
+.image-camera{
+
+width: 20px;
+height:20px;
+position: relative;
+bottom:  7px;
+
+
+}
+
+
+.image{
+
+    width:20px ;
+    height: 20px;
+}
+
+
+.globale{
+
+    display: flex;
+    justify-content: space-around;
+    background-color: indigo;
+    color: aliceblue;
+}
+
+
+.input{
+    margin-top: 30px;
+    
+}
+
+#edit{
+  margin-top: 1Opx;
+}

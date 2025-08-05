@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Jost:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&family=Zilla+Slab:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+.premier {
+    display: flex;
+
+}
+
+.a {}
+
+.deuxieme {
+    display: flex;
+
+
+
+
+}
+
+
+
+
+.text_visible {
+    border: solid;
+    color: black;
+    width: 400px;
+
+    height: 200px;
+    background-color: aqua;
+
+
+}
+
+
+
+.text_visible p {
+    font-family: "Arimo",
+        sans-serif;
+
+}
+
+.text_invisible {
+    border: solid;
+    color: black;
+    overflow: hidden;
+    width: 400px;
+    height: 200px;
+    background-color: aquamarine;
+
+}
+
+.text_invisible p {
+    font-family: "pacifico-regular",
+        sans-serif;
+}
+
+.text_barre {
+    border: solid;
+    color: black;
+    overflow: scroll;
+    width: 400px;
+    height: 200px;
+    background-color: blueviolet;
+
+}
+
+.text_barre p {
+    font-family: "Barlow", sans-serif;
+}
+
+.text_auto {
+
+    border: solid;
+    color: black;
+    overflow: auto;
+
+
+    width: 400px;
+    height: 200px;
+    background-color: bisque;
+}
+
+.text_auto {
+    font-family: "Zilla Slab", serif;
+}

@@ -1,0 +1,25 @@
+.tete{
+
+    display: flex;
+    margin: 2px;
+    justify-content:space-around;
+    align-items: center;
+    background-color:hotpink;
+}
+
+.contenu_main{
+
+    display: flex;
+    justify-content: space-between
+}
+
+.date_lieu{
+    display: flex;
+    justify-content:space-between;
+    align-items: flex-start;
+}
+
+.naissance_francais p ,.naissance_arabe p , .date p {
+    padding: 5px;
+}
+
